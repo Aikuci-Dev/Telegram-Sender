@@ -1,0 +1,19 @@
+{
+  "name": "telegram-sender",
+  "version": "1.0.0",
+  "description": "Telegram Sender built with Effect TS",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "prepare": "bunx effect-language-service patch || true"
+  },
+  "dependencies": {
+    "effect": "^3.17.6"
+  },
+  "devDependencies": {
+    "@effect/language-service": "^0.2.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
