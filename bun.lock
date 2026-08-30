@@ -4,17 +4,37 @@
   "workspaces": {
     "": {
       "name": "telegram-sender",
-      "dependencies": {
-        "effect": "^3.17.6",
-      },
       "devDependencies": {
-        "@effect/language-service": "^0.2.0",
-        "oxfmt": "^0.65.0",
-        "oxlint": "^1.80.0",
-        "tsx": "^4.19.2",
-        "typescript": "^5.7.3",
+        "@effect/language-service": "catalog:",
+        "oxfmt": "catalog:",
+        "oxlint": "catalog:",
+        "tsx": "catalog:",
+        "typescript": "catalog:",
       },
     },
+    "apps/bot": {
+      "name": "@telegram-sender/bot",
+      "version": "1.0.0",
+      "dependencies": {
+        "@telegram-sender/core": "workspace:*",
+        "effect": "catalog:",
+      },
+    },
+    "packages/core": {
+      "name": "@telegram-sender/core",
+      "version": "1.0.0",
+      "dependencies": {
+        "effect": "catalog:",
+      },
+    },
+  },
+  "catalog": {
+    "@effect/language-service": "^0.2.0",
+    "effect": "^3.17.6",
+    "oxfmt": "^0.65.0",
+    "oxlint": "^1.80.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3",
   },
   "packages": {
     "@effect/language-service": ["@effect/language-service@0.2.0", "", {}, "sha512-DoK41yKGyQv79o0ca8gxEogMlt+IphXkdCXwgenbQjH1BXKD7tJAr0+VsDhblycQcvQ39f1l9NZN9CBqjM9ALA=="],
@@ -148,6 +168,10 @@
     "@oxlint/binding-win32-x64-msvc": ["@oxlint/binding-win32-x64-msvc@1.80.0", "", { "os": "win32", "cpu": "x64" }, "sha512-yAnO7lwBYQnz2pcfBPIGQQZWIX5zd5R/1aAKIF3oE+TVj7IhoHcROjOkz3sRDngzqhfPKfFaXqug5j5rE5dn6Q=="],
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
+
+    "@telegram-sender/bot": ["@telegram-sender/bot@workspace:apps/bot"],
+
+    "@telegram-sender/core": ["@telegram-sender/core@workspace:packages/core"],
 
     "effect": ["effect@3.22.1", "", { "dependencies": { "@standard-schema/spec": "^1.0.0", "fast-check": "^3.23.1" } }, "sha512-TNoXushmPOBAjJlthF5d2QwnX2xBPEtcNJr5XKNKbRLbDvBcOYkXlYDfvGfSA0zriwLFuCll5MDtNMAdZL17PQ=="],
 

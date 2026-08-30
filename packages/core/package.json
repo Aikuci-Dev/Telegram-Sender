@@ -1,0 +1,15 @@
+{
+  "name": "@telegram-sender/core",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "dependencies": {
+    "effect": "catalog:"
+  }
+}

@@ -9,11 +9,22 @@
     "noUncheckedIndexedAccess": true,
     "noImplicitOverride": true,
     "skipLibCheck": true,
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
     "plugins": [
       {
         "name": "@effect/language-service"
       }
     ]
   },
-  "include": ["src/**/*"]
+  "files": [],
+  "references": [
+    {
+      "path": "./packages/core"
+    },
+    {
+      "path": "./apps/bot"
+    }
+  ]
 }
