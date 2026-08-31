@@ -6,6 +6,8 @@
   "type": "module",
   "scripts": {
     "start": "pnpm --filter @telegram-sender/bot start",
+    "start:cli": "vp -C packages/cli pack && node packages/cli/dist/index.mjs",
+    "build": "vp -C packages/core pack",
     "typecheck": "tsc -b",
     "lint": "vp lint",
     "lint:fix": "vp lint --fix",

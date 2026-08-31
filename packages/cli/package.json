@@ -1,0 +1,23 @@
+{
+  "name": "@telegram-sender/cli",
+  "version": "1.0.0",
+  "description": "Command-line interface consuming @telegram-sender/core",
+  "bin": {
+    "tg-sender": "./dist/index.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "vp pack"
+  },
+  "devDependencies": {
+    "@effect/platform-node": "catalog:",
+    "@telegram-sender/core": "workspace:*",
+    "effect": "catalog:"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
