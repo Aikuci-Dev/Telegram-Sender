@@ -12,12 +12,13 @@
     "format": "oxfmt --check",
     "format:write": "oxfmt",
     "check": "oxlint && oxfmt --check",
-    "prepare": "node node_modules/@effect/language-service/index.cjs patch || true"
+    "prepare": "effect-tsgo patch --oxlint"
   },
   "devDependencies": {
-    "@effect/language-service": "catalog:",
+    "@effect/tsgo": "catalog:",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
+    "oxlint-tsgolint": "catalog:",
     "tsx": "catalog:",
     "typescript": "catalog:"
   },

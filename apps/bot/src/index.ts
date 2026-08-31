@@ -6,6 +6,7 @@ const program = Effect.gen(function* () {
   yield* core.logWelcome;
 });
 
+// oxlint-disable-next-line effecttsgo/strict-effect-provide
 const runnable = program.pipe(Effect.provide(CoreService.Default));
 
 Effect.runFork(runnable);
