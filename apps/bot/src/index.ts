@@ -7,6 +7,6 @@ const program = Effect.gen(function* () {
 });
 
 // oxlint-disable-next-line effecttsgo/strict-effect-provide
-const runnable = program.pipe(Effect.provide(CoreService.Default));
+const runnable = program.pipe(Effect.provide(CoreService.layer));
 
 Effect.runFork(runnable);
