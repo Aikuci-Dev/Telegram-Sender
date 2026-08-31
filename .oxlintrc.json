@@ -70,5 +70,5 @@
       }
     ]
   },
-  "ignorePatterns": ["repos", "node_modules", "bun.lock"]
+  "ignorePatterns": ["repos", "node_modules", "pnpm-lock.yaml"]
 }

@@ -1,0 +1,14 @@
+packages:
+  - apps/*
+  - packages/*
+
+catalog:
+  effect: ^3.17.6
+  "@effect/language-service": ^0.2.0
+  oxfmt: ^0.65.0
+  oxlint: ^1.80.0
+  tsx: ^4.19.2
+  typescript: ^5.7.3
+
+allowBuilds:
+  esbuild: true

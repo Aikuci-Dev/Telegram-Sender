@@ -1,4 +1,5 @@
 repos
+dist
 
 node_modules
-bun.lock
+pnpm-lock.yaml
