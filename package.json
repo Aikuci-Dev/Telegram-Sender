@@ -7,20 +7,25 @@
   "scripts": {
     "start": "pnpm --filter @telegram-sender/bot start",
     "typecheck": "tsc -b",
-    "lint": "oxlint",
-    "lint:fix": "oxlint --fix",
-    "format": "oxfmt --check",
-    "format:write": "oxfmt",
-    "check": "oxlint && oxfmt --check",
-    "prepare": "effect-tsgo patch --oxlint"
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
+    "format": "vp fmt --check",
+    "format:write": "vp fmt",
+    "check": "vp check",
+    "prepare": "vp config && effect-tsgo patch --oxlint"
   },
   "devDependencies": {
     "@effect/tsgo": "catalog:",
-    "oxfmt": "catalog:",
-    "oxlint": "catalog:",
-    "oxlint-tsgolint": "catalog:",
     "tsx": "catalog:",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": "26.1.0",
+      "onFail": "download"
+    }
   },
   "packageManager": "pnpm@12.1.0"
 }
